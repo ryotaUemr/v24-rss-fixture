@@ -5,6 +5,9 @@
     <link>https://ryotauemr.github.io/v24-rss-fixture/feed.xml</link>
     <description>配信テスト専用の架空記事です。実際のニュースではありません。</description>
     <language>ja</language>
+    <item><title>【テスト 03】見出しの表示確認</title><link>https://ryotauemr.github.io/v24-rss-fixture/article-03.html</link><guid isPermaLink="false">v24-fixture-03</guid><pubDate>Sun, 20 Dec 2026 20:05:21 GMT</pubDate><description>開発用の架空記事です。</description></item>
+    <item><title>【テスト 02】リンクの表示確認</title><link>https://ryotauemr.github.io/v24-rss-fixture/article-02.html</link><guid isPermaLink="false">v24-fixture-02</guid><pubDate>Sun, 20 Dec 2026 20:04:21 GMT</pubDate><description>開発用の架空記事です。</description></item>
+    <item><title>【テスト 01】月曜と火曜の重複確認</title><link>https://ryotauemr.github.io/v24-rss-fixture/article-01.html</link><guid isPermaLink="false">v24-fixture-01</guid><pubDate>Sun, 20 Dec 2026 20:03:21 GMT</pubDate><description>開発用の架空記事です。</description></item>
     <item>
       <title>【テスト】初回登録用 00</title>
       <link>https://ryotauemr.github.io/v24-rss-fixture/feed.xml</link>
